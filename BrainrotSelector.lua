@@ -1,4 +1,3 @@
-local function PreventCopy(input)
     local output = ""
     for i = 1, #input do
         output = output .. string.char(string.byte(input, i) + (i % 2 == 0 and 1 or -1))
